@@ -31,8 +31,8 @@ A modern React implementation of the classic 2048 puzzle game featuring a beauti
 
 1. **Clone the repository**:
    ```bash
-   git clone <repository-url>
-   cd 2048
+   git clone https://github.com/VijaiMegala/2048-board-game.git
+   cd 2048-board-game
    ```
 
 2. **Install dependencies**:
