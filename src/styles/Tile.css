@@ -1,0 +1,159 @@
+.tile {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 600;
+  border-radius: 4px;
+  transition: all 0.15s ease-in-out;
+  position: relative;
+  font-size: 1.5rem;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.tile-empty {
+  background-color: #faf8f5;
+  border: 1px solid #e6ddd4;
+}
+
+.tile-new {
+  animation: tile-appear 0.2s ease-in-out;
+}
+
+.tile-merged {
+  animation: tile-merge 0.2s ease-in-out;
+}
+
+@keyframes tile-appear {
+  0% {
+    transform: scale(0);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes tile-merge {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* Tile value specific styles - Warm earthy palette */
+.tile-2 {
+  background-color: #faf8f5;
+  color: #8b7355;
+  border-color: #e6ddd4;
+}
+
+.tile-4 {
+  background-color: #f5f1eb;
+  color: #8b7355;
+  border-color: #d4c4b0;
+}
+
+.tile-8 {
+  background-color: #e8a87c;
+  color: #ffffff;
+  border-color: #d4966b;
+}
+
+.tile-16 {
+  background-color: #d4966b;
+  color: #ffffff;
+  border-color: #c0855a;
+}
+
+.tile-32 {
+  background-color: #c0855a;
+  color: #ffffff;
+  border-color: #a67347;
+}
+
+.tile-64 {
+  background-color: #e67e22;
+  color: #ffffff;
+  border-color: #d35400;
+}
+
+.tile-128 {
+  background-color: #f1c40f;
+  color: #ffffff;
+  font-size: 1.3rem;
+  border-color: #e6b800;
+}
+
+.tile-256 {
+  background-color: #e6b800;
+  color: #ffffff;
+  font-size: 1.3rem;
+  border-color: #d4a600;
+}
+
+.tile-512 {
+  background-color: #d4a600;
+  color: #ffffff;
+  font-size: 1.3rem;
+  border-color: #c29900;
+}
+
+.tile-1024 {
+  background-color: #c29900;
+  color: #ffffff;
+  font-size: 1.1rem;
+  border-color: #b08f00;
+}
+
+.tile-2048 {
+  background-color: #8b7355;
+  color: #ffffff;
+  font-size: 1.1rem;
+  border-color: #7a6549;
+}
+
+/* Higher values */
+.tile-4096,
+.tile-8192,
+.tile-16384,
+.tile-32768,
+.tile-65536 {
+  background-color: #6c5b47;
+  color: #ffffff;
+  font-size: 1rem;
+  border-color: #5a4a3a;
+}
+
+/* Responsive font sizes for smaller boards */
+@media (max-width: 480px) {
+  .tile {
+    font-size: 1.2rem;
+  }
+  
+  .tile-128,
+  .tile-256,
+  .tile-512 {
+    font-size: 1rem;
+  }
+  
+  .tile-1024,
+  .tile-2048 {
+    font-size: 0.9rem;
+  }
+  
+  .tile-4096,
+  .tile-8192,
+  .tile-16384,
+  .tile-32768,
+  .tile-65536 {
+    font-size: 0.8rem;
+  }
+}

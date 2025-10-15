@@ -1,0 +1,45 @@
+.board {
+  display: grid;
+  gap: 8px;
+  padding: 8px;
+  background-color: #8b7355;
+  border: 2px solid #7a6549;
+  border-radius: 8px;
+  aspect-ratio: 1;
+  max-width: 500px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.board-cell {
+  background-color: #faf8f5;
+  border: 1px solid #e6ddd4;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 60px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .board {
+    gap: 6px;
+    padding: 6px;
+  }
+  
+  .board-cell {
+    min-height: 50px;
+  }
+}
+
+@media (max-width: 480px) {
+  .board {
+    gap: 4px;
+    padding: 4px;
+  }
+  
+  .board-cell {
+    min-height: 40px;
+  }
+}
